@@ -36,3 +36,18 @@ int main(){
 	return 0;
 }
 ```
+
+### Example Results
+```c++
+1D Lookup -1: 5
+1D Lookup  5: 7.5
+1D Lookup 11: 10
+
+2D Lookup -1, -1: 5
+1D Lookup -1,  5: 7.5
+1D Lookup  5, -1: 7.5
+1D Lookup  5,  5: 10
+1D Lookup  5, 11: 12.5
+1D Lookup  11, 5: 12.5
+1D Lookup  11,11: 15
+```
