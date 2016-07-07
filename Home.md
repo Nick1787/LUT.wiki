@@ -14,7 +14,7 @@ const float LUT2D_XDATA[2] = {0,10};
 const float LUT2D_YDATA[2] = {0,10};
 const float LUT2D_ZDATA[2][2] = {{5,10},{10,15}};
 
-//Instantiate a LUT1D
+//Instantiate LUT's
 LUT1D<2> Tbl1D(LUT1D_XDATA,LUT1D_ZDATA);
 LUT2D<2,2> Tbl2D(LUT2D_XDATA,LUT2D_YDATA,LUT2D_ZDATA);
 
